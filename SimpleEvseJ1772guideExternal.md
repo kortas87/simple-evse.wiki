@@ -9,7 +9,7 @@ These products can be obtained from [EV Power](http://www.ev-power.eu/index.php?
 
 ## Introduction ##
 
-Here is a list of cars having J1772/Type 2 charging possibilities. All of these cars can be charged at a station built using simple EVSE kit. In this document we will show you how make such a charging station. The maximum amperage (charging power) is limited **only** by cars internal charger of course ([FAQ](FAQ.md)).
+Here is a list of cars having J1772/Type 2 charging possibilities. All of these cars can be charged at a station built using simple EVSE kit. In this document we will show you how make such a charging station. The maximum amperage (charging power) is limited **only** by cars internal charger of course ([FAQ](FAQ)).
 
 **NOTE: We have tested our station made according to this guide with a new eGolf - it does work.**
 
