@@ -41,6 +41,8 @@ Basic information about signaling protocol and connectors:
 
 ![http://evracing.cz/wiki/simple-evse/images/mennekes-konektor.png](http://evracing.cz/wiki/simple-evse/images/mennekes-konektor.png)
 
+![http://evracing.cz/wiki/simple-evse/images/j1772-konektor.png](http://evracing.cz/wiki/simple-evse/images/j1772-konektor.png)
+
 **WARNING: This guide does not include any information about PP (proximity pilot). Please check more information about it in Wikipedia - see the links above (IEC\_62196). PP-PE resistance should normally tell the EVSE the cable's cross-section in order to allow safe current, however simple EVSE does not care about that (therefore simple). Your cable should probably include appropriate PP resistor, or car may refuse to charge.**
 
 ## Step 1 - prepare EVSE-KIT wiring harness ##
