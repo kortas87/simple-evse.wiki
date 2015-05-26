@@ -4,7 +4,6 @@
 The project was moved to Github from Google Code.
 
 **24.12.2014**
----
 At the moment we are testing new sealed AC/DC converters which should replace the original black 12V 500mA power adapters. The greatest advantage is that these power supply units are small enough to fit in the connector J1772 easily (no need for pushing or changing anything) and they are more or less water resistant (please do not forget that in the connector there are usually other things as well which may cause short if too much of water gets in - e.g. relay contacts)
 
 ## Project introduction ##
