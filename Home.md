@@ -14,9 +14,9 @@ We have developed a board based on PIC microcontroller which is able to generate
 
 The kit can be obtained from [EV Power](http://www.ev-power.eu/index.php?cl=search&searchparam=EVSE) (Czech Republic).
 
-  * [How to make your own J1772 connector with EVSE](SimpleEvseJ1772guide.md)
-  * [J1772 button connection scheme](J1772buttonConnectionSchematic.md)
-  * [Setting different charging current limit (6 - 20A)](HowToSetDifferentCurrentLimit.md)
+  * [How to make your own J1772 connector with EVSE](SimpleEvseJ1772guide)
+  * [J1772 button connection scheme](J1772buttonConnectionSchematic)
+  * [Setting different charging current limit (6 - 20A)](HowToSetDifferentCurrentLimit)
 
 ![http://evracing.cz/wiki/simple-evse/images/evse-scheme.png](http://evracing.cz/wiki/simple-evse/images/evse-scheme.png)
 
