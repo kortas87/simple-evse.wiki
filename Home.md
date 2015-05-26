@@ -1,6 +1,6 @@
 # NEWS #
 
-**26.5.2015
+**26.5.2015**
 The project was moved to Github from Google Code.
 
 **24.12.2014**
