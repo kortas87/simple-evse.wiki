@@ -1,5 +1,7 @@
 #This guide will show you how to build EVSE charging station.
 
+** Please note that this document can be applied to both "Type 2" (also known as Mennekes 3phase) and "J1772" (one phase) connectors.**
+
 <img src='http://evracing.cz/wiki/simple-evse/images/type2station_description.png' align='right' />
 
 
