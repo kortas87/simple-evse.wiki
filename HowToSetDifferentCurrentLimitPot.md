@@ -28,3 +28,10 @@ Vpin = 5*pot_value/255
   * for 10A the voltage should be around 4.12V
 
 Minimum is 6A and the voltage is 4.35V. Above 4.4V it means that this potentiometer feature of setting current is not used and default 16A is used.
+
+Volts = 5*(240 - 3*amps)/256
+
+18A: 3.63V
+20A: 3.52V
+25A: 3.22V
+32A: 2.81V
