@@ -31,7 +31,9 @@ Minimum is 6A and the voltage is 4.35V. Above 4.4V it means that this potentiome
 
 Volts = 5*(240 - 3*amps)/256
 
+Voltage divider: https://en.wikipedia.org/wiki/Voltage_divider
+
   * 18A: 3.63V
   * 20A: 3.52V
-  * 25A: 3.22V
-  * 32A: 2.81V
+  * 25A: 3.22V (R1 = 6k8, R2 = 3k9)
+  * 32A: 2.81V (R1 = 6k8, R2 = 5k6)
