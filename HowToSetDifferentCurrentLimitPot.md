@@ -33,7 +33,10 @@ Volts = 5*(240 - 3*amps)/256
 
 In brackets you can find approximate values for resistor divider (https://en.wikipedia.org/wiki/Voltage_divider) which can be used instead of potentiometer.
 
-  * 18A: 3.63V (R1 = 6k8, R2 = 2k4)
-  * 20A: 3.52V (R1 = 6k8, R2 = 2k7)
-  * 25A: 3.22V (R1 = 6k8, R2 = 3k9)
-  * 32A: 2.81V (R1 = 6k8, R2 = 5k6)
+Voltage divider is calculated to match desired volts:
+Volts = R1/(R1+R2)*5
+
+  * 18A: 3.63V (R1 = 2k4, R2 = 6k8)
+  * 20A: 3.52V (R1 = 2k7, R2 = 6k8)
+  * 25A: 3.22V (R1 = 3k9, R2 = 6k8)
+  * 32A: 2.81V (R1 = 5k6, R2 = 6k8)
