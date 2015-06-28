@@ -1,9 +1,12 @@
+You can find all the important information for Simple EVSE in this wiki. For Simple EVSE Wallbox please check comprehensive [PDF datasheet](http://evracing.cz/wiki/simple-evse-wb/manual.pdf).
+
 # NEWS #
 
 **12.6.2015**
 
 Introducing [Simple EVSE Wallbox](http://evracing.cz/wiki/simple-evse-wb/manual.pdf)
 Available at: http://www.ev-power.eu/EVCharge-Products/
+For solar power plant integration using current sensor please contact me for further information. It is currently at testing phase.
 
 **26.5.2015**
 
