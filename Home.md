@@ -1,5 +1,10 @@
 # NEWS #
 
+**12.6.2015**
+
+Introducing [Simple EVSE Wallbox](http://evracing.cz/wiki/simple-evse-wb/manual.pdf)
+Available at: http://www.ev-power.eu/EVCharge-Products/
+
 **26.5.2015**
 
 The project was moved to Github from Google Code.
