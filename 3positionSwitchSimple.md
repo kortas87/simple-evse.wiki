@@ -1,5 +1,5 @@
 #How to use 3 position switch for 6-10-16A
-(has higher priority than pin4)
+(has higher priority than pin4 configuration)
 
 # How to have simple 6-10-16A switch #
 
